@@ -1,0 +1,39 @@
+#titre-principal{
+    color:blue;
+    font-size: 18px;
+}
+body{
+    background-color: rgb(110, 138, 10);
+    font-style:normal;
+}
+#bon{
+    color:blueviolet;
+    font-weight: bold;
+}
+.barre-haut{
+    padding: 16px;
+    background-color: #a05467;
+}
+.menu{
+    display:flex;
+    flex-direction: row;
+    align-items:center;
+    gap:40px;
+    justify-content: center;
+}
+.pied{
+    background-color: aqua;
+    gap:10px
+}
+
+.image1{
+    border-radius:100px;
+    background-image: -moz-element(-moz-element);
+
+}
+
+.fictive{
+    background-color: #a05467;
+    color:bisque;
+    font-size: 50px;
+}
