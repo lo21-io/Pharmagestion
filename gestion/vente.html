@@ -6,6 +6,10 @@
     <title>Pharmagestion. Dr ndeye Coumba Faye, pharmacienne</title>
 </head>
 <body>
+
+    <h1>Vente au comptoir</h1>
+
+
     <nav>
         <ul>
             <li><a href=".//produit.html">produit</a></li>
@@ -14,5 +18,81 @@
             <li><a href="../index.html">Deconnection</a></li>
         </ul>
     </nav>
+
+    <fieldset>
+        <legend>Nouvel vente</legend><br>
+        <label for="Produit">Produit</label><br>
+        <select name="Produit" id="Produit">
+            <option value="">paracetamol500 mg, boite de 16 comprimes . 700FCFA</option>
+            <option value="">ibuprofene 400mg, boite de 20 comprimes . 1400FCFA</option>
+            <option value="">Spray nasal a l'eau de mer, 100ml . 3600FCFA</option>
+            <option value="">Smectite, boite de 30 sachets . 3300FCFA</option>
+            <option value="">beurre de karite pur 250g . 2500FCFA</option>
+        </select><br>
+
+        <label for="Quantite">Quantite</label><br>
+        <input type="number" min="1" max="20" value="1"><br>
+
+        <label for="Vendeur">Vendeur</label><br>
+        <select name="" id="">
+            <option value="">Awa Mbaye</option>
+            <option value="">Moussa Sene</option>
+            <option value="">Ibrahima Gueye</option>
+        </select><br>
+
+        <label for="Date et heure">Date et heure</label><br>
+        <input type="datetime-local" name="Date et heure" id="Date et heure"><br>
+
+        <label for="Paiement">Paiement</label><br>
+        <input type="radio" checked>
+        <label for="Especes">Especes</label>
+        <input type="radio" >
+        <label for="WAVE">WAVE</label>
+        <input type="radio" >
+        <label for="Orange Money">Orange Money</label><br>
+        <button>Enreigistrer la vente</button>
+    </fieldset>
+
+    <h2>Vente du jour</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Heure</th>
+                <th>Produit</th>
+                <th>Quantite</th>
+                <th>Prix unitaire</th>
+                <th>Total (FCFA)</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>09:12</td>
+                <td>paracetamol500 mg, boite de 16 comprimes</td>
+                <td>2</td>
+                <td>700</td>
+            </tr>
+            <tr>
+                <td>10:40</td>
+                <td>Spray nasal a l'eau de mer, 100ml</td>
+                <td>1</td>
+                <td>3600</td>
+            </tr>
+            <tr>
+                <td>11:05</td>
+                <td>beurre de karite pur 250g</td>
+                <td>3</td>
+                <td>2500</td>
+            </tr>
+        </tbody>
+        <tfoot>
+        <tr>
+                <th colspan="4">Total du jour</th>
+                <td>12 500</td>
+            </tr>
+
+        </tfoot>
+
+    </table>
+
 </body>
 </html>
