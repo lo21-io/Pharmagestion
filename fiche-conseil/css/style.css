@@ -1,0 +1,122 @@
+/* consigne 1 */
+*{
+    font-family: sans-serif;
+    color:#2b2b2b;
+    line-height: 1.6;
+
+}
+
+/*consigne 2 */
+h1,h2{
+    color:#146b45
+}
+
+/* consigne 3 */
+h1{
+    font-size: 32px;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* consigne 4 */
+h2{
+    font-size: 22px;
+    text-decoration: underline;
+
+}
+
+/* consigne 5 */
+a{
+    text-decoration: none;
+    color:#1f8a5b
+}
+
+/* consigne 6 */
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+    color:#146b45;
+    text-shadow: 1px 1px 2px #9fd3b8;
+
+}
+
+/* consigne 7 */
+p + nav{
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* consigne 8 */
+#fiche-date{
+    font-size: 14px;
+    color:#6b6b6b;
+    text-align: right;
+}
+
+/* consigne 9 */
+.chapeau{
+    font-size: 18px;
+    font-style: italic;
+    color:#6b6b6b;
+    text-indent: 30px;
+}
+
+/* consigne 1o */
+.alert{
+    background-color: #fdecea;
+}
+
+/* consigne 11 */
+div p {
+    color: #c0392b;
+    font-weight: bold;
+}
+
+/* consigne 12 */
+form + p{
+    font-size: 13px;
+    color:#6b6b6b;
+    text-align: center;
+}
+
+/* consigne 13  */
+h2 +p{
+    font-weight: 600;
+    color:#146b45
+}
+
+/* consigne 14 */
+a[href="../horaires.html"]{
+    font-style: oblique;
+
+}
+/* consigne 15 */
+.souligne:hover{
+    text-decoration: underline;
+}
+/* consigne 16 */
+
+input[type="tel"], input[type="email"]{
+    width :300px;
+    height :30px;
+    font-size: 16px;
+}
+ /* consigne 17 */
+
+ input[type="submit"]{
+    background-color: #1f8a5b;
+    color:#ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    width: 140px;
+    height: 40px;
+    cursor: pointer;
+    transition: 0.3s;
+
+ }
+ /* consigne 18 */
+ input:hover[type="submit"]{
+    background-color: #146b45;
+ }
