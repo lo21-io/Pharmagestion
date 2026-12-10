@@ -188,6 +188,7 @@ hr{
  .tableau-catalogue tr:hover td{
     background: #fff6dc;
  }
+ /* encadre et bouton */
  .dispo, .commande{
     display: inline-block;
     padding: 3px 12px;
