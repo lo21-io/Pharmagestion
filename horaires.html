@@ -4,27 +4,29 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Horaires et garde  . Pharmacie ndèye Coumba</title>
+    <link rel="stylesheet" href=".//css/style.css">
 
 </head>
 <body>
     <!-- En- tete :  -->
-     <div>
-     <img src="/image/logo.png" alt="" width="60" heigh="60"/>
-     </div>
+      <div class="entete">
+            <!-- En- tete : le nom de pharmacie et le menu -->
+            <img class="entete img" src="/image/logo.png" alt="" width="60" heigh="60"/>
+            
+            <strong class="entetenom">Pharmacie Ndeye Coumba </strong>
+            <ul class="entete ul">
+                <li class="entete il"><a class="entete a" href="index.html">Accueil</a></li>
+                <li class="entete il"><a class="entete a" href="services.html">Nos services</a></li>
+                <li class="entete il"><a class="entete a" href="horaires.html">Horaires et garde</a></li>
+                <li class="entete il"><a class="entete a" href="catalogue.html">Catalogue</a></li>
+                <li class="entete il"><a class="entete a" href="contact.html">Contact</a></li>
+            </ul>
+        </div>
 
-     <div>
-    <h1>Horaires et garde </h1>
-     <ul>
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="services.html"> Decouvrir Nos services</a></li>
-        <li><a href="horaires.html">Horaires et garde</a></li>
-        <li><a href="catalogue.html">Catalogue</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
-    </div>
-    <h2>Nos prochaine gardes </h2>
-    
-    <table border="1">
+        <div class="contenu">
+            <h1>Horaires et garde</h1>
+            <h2>Nos horaires</h2>
+            <table class="tableau-catalogue tableau-horaires">
         <tr>
             <th>Jour</th>
             <th>Horaires</th>
@@ -42,8 +44,9 @@
             <td><strong>ferme</strong> sauf jour de garde</td>
         </tr>
     </table>
-    <br>
-    <table border="1">
+    <h2>Nos prochaine gardes </h2>
+    <p>Les jours de garde. la pharmacie reste ouvert 24 heures sur 24, 8h à 8h le lendemain. Les gardes sont fixees par roulement entre les pharmacies de guèdiawaye.</p>
+    <table class="tableau-catalogue tableau-horaires tableau-garde">
         <tr>
             <th>Date</th>
             <th>Horaires</th>
@@ -60,35 +63,41 @@
             <td>Dimanche 6 decembre 2026</td>
             <td>8h à 8h le lendemain</td>
         </tr>
-
+        
     </table>
-
-
     
-  
-
-        <p>
-            Les jours de garde. la pharmacie reste ouvert 24 heures sur 24, 8h à 8h le lendemain. Les gardes sont fixees par roulement entre les pharmacies de guèdiawaye.
-        </p>
-          
-        <p><H3>Aide : </H3> En dehors de nos gardes, renseignez-vous aupres des autres pharmacies du quartier ou appelez-vous ; un message sur le repondeur indiquer sur la pharmacie de garde.</H3></p>
-
-        <div>
-        <h2>nous trouve</h2>
-        <p>Route principale, a code rond point. Guediawaye </p>
+    <!-- p>Aide : --><p class="info"> En dehors de nos gardes, renseignez-vous aupres des autres pharmacies du quartier ou appelez-vous ; un message sur le repondeur indiquer sur la pharmacie de garde.</p>
+    
+    <h2>nous trouve</h2>
+    <p>Route principale, a code rond point. Guediawaye </p>
+    <div class="plan">
         <iframe src="https://maps.google.com/maps?q=Gu%C3&A9diawaye&amp;z=14&amp;output=embed" width="600"height="400" title="carte de Guediawaye : situation de la pharmacie"></iframe>
+        <p><a href="https://maps.google.com/maps?q=Gu%C3&A9diawaye&amp;z=14&amp;output=embed">Ouvre la carte dans Google Maps</a></p>
         </div>
+        
+        <a class="bouton" href=".//index.html">Retour a l'acceuil</a>
+    </div>
 
-   <li><a href="services.html"> Retour a Nos services</a></li>
-   <a href="../gestion/connexion.html">Espace de gestion</a>
-   
 <hr>
-      <!--
+
+<!--
     le pied de page : leurs contacts et le lieu du pharmacie.
     -->
-    <div>
-        
+    <div class="pied">
+        <div class="piede-p">
+        <p>Pharmacie Ndèye Coumba, Route principale a côté du rond point, Guédiawaye</p>
+        <p>Téléphone : 77 000 00 00 | E-mail : pharmacie.ndèyecoumba@exemple.sn</p>
+    <p>Ouvert du lundi au samdi, de 8h à 22h</p>
     </div>
-        <small>projet pedagogique - structure fictive</small>
+
+    <!-- <a href="https://www.google.com/maps/search/Guédiawaye">Nous trouver sur la carte </a> -->
+
+    <a class="piede-a" href="../gestion/connexion.html" id="gestion-i">Espace de gestion</a>
+    <pre>
+<div>
+      <small>projet pedagogique - structure fictive</small>
+</div>
+</div>
+</pre>
 </body>
 </html>

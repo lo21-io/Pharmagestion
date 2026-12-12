@@ -149,7 +149,7 @@ hr{
     padding: 20px 20px 40px 20px;
 
  }
- .contenu-h1{
+ .contenu h1{
     text-align: center;
     padding-bottom: 10px;
     border-bottom: 3px solid #12684a;
@@ -173,13 +173,13 @@ hr{
     border-bottom: 1px solid #cfe5db;
  }
  /* categorie */
- #categorie3{
+ tr .categorie{
     background: #e0f2ea;
     font-weight: bold;
     color: #12684a;
     border-right: 3px solid #12684a;
  }
- #note4{
+ .note{
     text-align: center;
     font-style: italic;
     color: #555555;
@@ -208,3 +208,196 @@ hr{
     border-left: 8px solid #f2a900;
     padding: 12px 20px;
  }
+
+ /* partie 1 2 Partie Services  */
+
+ .intro{
+   text-align: center;
+   font-size: 18px;
+   color: #555555;
+ }
+
+ /* partie 3 les quatres de servies  */
+ .services{
+   text-align: center;
+ }
+ .service{
+   display: inline-block;
+   width: 38%;
+   vertical-align: top;
+   margin: 1.5%;
+   padding: 20px;
+   background: white;
+   border: 1px solid #cfe5db;
+   border-top: 5px solid #12684a ;
+   border-radius: 8px ;
+   text-align: left;
+ }
+
+ /* partie 4 */
+
+ .service img{
+   display: block;
+   max-width: 100%; 
+   height: auto; 
+   border-radius: 8px;
+   margin-bottom: 12px;
+
+ }
+
+ .service h2{
+   margin-top: 0;
+   font-size: 20px;
+ }
+
+ /* parti 5 */
+
+ .info mark{
+   background: transparent;
+   color: #7a5200;
+   font-weight: bold;
+ }
+ .lexique dt{
+   font-weight: bold;
+   color: #12684a;
+   margin-top: 12px;
+ }
+
+ .lexique dd{
+   margin: 8px;
+   padding-left: 15px;
+   border-left: 15px;
+   border-left: 3px solid #cfe5db;
+ }
+
+ /* partie horaires et garde */
+ .contenu h2{
+   border-left: 6px solid #f2a900;
+   padding-left: 12px ;
+   margin-top: 35px;
+ }
+
+ /* les deux tableau */
+
+ .tableau-horaires{
+   width: 70%;
+ }
+ .tableau-horaires td:first-child{
+   color: #12684a;
+   font-weight: bold;
+ }
+
+ /* garde et jour ferme et encadre */
+ .tableau-garde th{
+   background: #1f2d2a;
+ }
+ .tableau-horaires strong{
+   color: #b3261e;
+ }
+  /* la garte le lien et le boutton */
+
+.plan{
+   background: white;
+   border: 1px solid #cfe5db;
+   border-radius: 10px;
+   padding: 15px;
+   margin: 15px 0px;
+}
+
+.plan iframe{
+   display: block;
+   width: 100%;
+   height: 400px;
+   border: 0;
+   border-radius: 6px;
+}
+
+.plan p{
+   margin: 12px 0px 0px 0px;
+}
+
+/* partie contact */
+
+/* Reuitiliser la charte : en tete et le pied de page */
+
+/* le contenu , les titres et les coordonnes */
+.coordonnees{
+   list-style: none;
+   margin: 0;
+   padding: 20px;
+   background: white;
+   border: 1px solid #cfe5db;
+   border-top: 5px #12684a solid;
+   border-radius: 8px;
+}
+
+.coordonnees li{
+   padding: 8px 0px;
+   border-bottom: 1px dashed #cfe5db;
+}
+.coordonnees li:last-child{
+   border-bottom: 0;
+}
+
+/* les deux block du formulaire */
+.formulaire fieldset{
+   background: white;
+   border: 1px solid #cfe5db;
+   border-radius: 8px;
+   padding: 15px 20px 20px 20px;
+   margin-bottom: 15px;
+}
+
+.formulaire legend{
+   color: #12684a;
+   font-weight: bold;
+   padding: 0 8px;
+}
+
+.formulaire label{
+   display: inline-block;
+   margin-top: 12px;
+   font-weight: bold;
+}
+
+/* les champs de saisie */
+.formulaire input[type="text"] , input[type="tel"] , input[type="email"] , select , textarea{
+   box-sizing: border-box;
+   width: 100%;
+   max-width: 450px;
+   padding: 10px;
+   margin-top: 4px;
+   border: 1px solid #9bbfb0;
+   border-radius: 6px;
+   font-size: 16px;
+   font-family: Arial;
+}
+.formulaire input[type="tel"]:focus,input[type="email"]:focus ,input[type="text"]:focus ,select:focus,textarea:focus{
+   border-color: #12684a;
+   outline: 3px solid #cfe5db;
+}
+
+/* bouton et carte */
+
+.formulaire ,input[type=submit] , input[type=reset]{
+   padding: 12px 28px;
+   border-radius: 25px;
+   font-size: 16px;
+   cursor: pointer;
+}
+
+input[type=submit]{
+   background: #12684a;
+   color: white;
+   border: 2px solid #12684a;
+
+}
+input[type=submit]:hover{
+   background: #0c4a35;
+}
+
+input[type=reset]{
+   background: white;
+   color: #12684a;
+   border: 2px solid #12684a;
+}
